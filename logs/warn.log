@@ -1,0 +1,49 @@
+2026-03-05 20:26:59 [error]: MongoDB connection error: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+2026-03-06 00:09:04 [error]: MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.ahcsh7y.mongodb.net
+2026-03-06 00:10:36 [error]: MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.ahcsh7y.mongodb.net
+2026-03-06 00:11:48 [error]: MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.ahcsh7y.mongodb.net
+2026-03-06 00:12:07 [error]: MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.ahcsh7y.mongodb.net
+2026-03-06 07:04:36 [error]: MongoDB connection error: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+2026-03-06 08:52:33 [error]: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\User\OneDrive\Desktop\imthon.5\src\models\User.js:57:3)
+    at async Kareem.execPre (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:2778:9
+    at async Promise.all (index 0)
+    at async model.create (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:2763:11)
+    at async register (C:\Users\User\OneDrive\Desktop\imthon.5\src\controllers\authController.js:19:18)
+2026-03-06 08:54:38 [error]: ReferenceError: next is not defined
+    at model.<anonymous> (C:\Users\User\OneDrive\Desktop\imthon.5\src\models\User.js:55:37)
+    at Kareem.execPre (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\kareem\index.js:68:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:642:5)
+    at async verifyEmail (C:\Users\User\OneDrive\Desktop\imthon.5\src\controllers\authController.js:52:5)
+2026-03-06 08:54:38 [warn]: 404 - Route topilmadi: /favicon.ico - /favicon.ico - GET - ::1
+2026-03-06 08:55:58 [error]: ReferenceError: next is not defined
+    at model.<anonymous> (C:\Users\User\OneDrive\Desktop\imthon.5\src\models\User.js:55:37)
+    at Kareem.execPre (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\kareem\index.js:68:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:642:5)
+    at async verifyEmail (C:\Users\User\OneDrive\Desktop\imthon.5\src\controllers\authController.js:52:5)
+2026-03-06 09:10:31 [warn]: 404 - Route topilmadi: /api/auth/cars - /api/auth/cars - POST - ::1
+2026-03-06 09:12:59 [warn]: 404 - Route topilmadi: /api/profil - /api/profil - GET - ::1
+2026-03-06 09:18:02 [warn]: 404 - Route topilmadi: /favicon.ico - /favicon.ico - GET - ::1
+2026-03-06 09:20:46 [warn]: Unauthorized access attempt: jwt expired
+2026-03-06 09:20:55 [warn]: Unauthorized access attempt: jwt malformed
+2026-03-06 09:31:19 [error]: TypeError: Cannot destructure property 'refreshToken' of 'req.body' as it is undefined.
+    at refreshToken (C:\Users\User\OneDrive\Desktop\imthon.5\src\controllers\authController.js:100:27)
+    at Layer.handleRequest (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\index.js:295:15
+    at processParams (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\index.js:582:12)
+    at next (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\index.js:186:3)
+2026-03-06 09:35:05 [warn]: Unauthorized access attempt: jwt expired
+2026-03-06 09:38:02 [warn]: 404 - Route topilmadi: /api/auth/reset-password/378a8e253dc7fe29be1acb12f34907823cd8eef3c69ae5dd26c345614df273dd - /api/auth/reset-password/378a8e253dc7fe29be1acb12f34907823cd8eef3c69ae5dd26c345614df273dd - GET - ::1
+2026-03-06 09:38:02 [warn]: 404 - Route topilmadi: /favicon.ico - /favicon.ico - GET - ::1

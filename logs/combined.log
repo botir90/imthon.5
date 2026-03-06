@@ -1,0 +1,110 @@
+2026-03-05 20:26:29 [info]: Server 3000-portda ishga tushdi
+2026-03-05 20:26:59 [error]: MongoDB connection error: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+2026-03-06 00:09:04 [info]: Server 3000-portda ishga tushdi
+2026-03-06 00:09:04 [error]: MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.ahcsh7y.mongodb.net
+2026-03-06 00:10:36 [info]: Server 3000-portda ishga tushdi
+2026-03-06 00:10:36 [error]: MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.ahcsh7y.mongodb.net
+2026-03-06 00:11:48 [info]: Server 3000-portda ishga tushdi
+2026-03-06 00:11:48 [error]: MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.ahcsh7y.mongodb.net
+2026-03-06 00:12:07 [info]: Server 3000-portda ishga tushdi
+2026-03-06 00:12:07 [error]: MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.ahcsh7y.mongodb.net
+2026-03-06 07:04:06 [info]: Server 3000-portda ishga tushdi
+2026-03-06 07:04:36 [error]: MongoDB connection error: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+2026-03-06 08:48:48 [info]: Server 3000-portda ishga tushdi
+2026-03-06 08:48:51 [info]: MongoDB Atlas connected: ac-1rfmekn-shard-00-01.ahcsh7y.mongodb.net
+2026-03-06 08:52:32 [info]: POST /api/auth/register - IP: ::1
+2026-03-06 08:52:33 [error]: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\User\OneDrive\Desktop\imthon.5\src\models\User.js:57:3)
+    at async Kareem.execPre (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:2778:9
+    at async Promise.all (index 0)
+    at async model.create (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:2763:11)
+    at async register (C:\Users\User\OneDrive\Desktop\imthon.5\src\controllers\authController.js:19:18)
+2026-03-06 08:53:49 [info]: Server 3000-portda ishga tushdi
+2026-03-06 08:53:51 [info]: Server 3000-portda ishga tushdi
+2026-03-06 08:53:53 [info]: MongoDB Atlas connected: ac-1rfmekn-shard-00-01.ahcsh7y.mongodb.net
+2026-03-06 08:53:59 [info]: POST /api/auth/register - IP: ::1
+2026-03-06 08:54:02 [info]: Verify email sent to qodirberganovbotir@gmail.com
+2026-03-06 08:54:02 [info]: New user registered: qodirberganovbotir@gmail.com
+2026-03-06 08:54:38 [info]: GET /api/auth/verify/f66dc7fd29323c8d6dd405b96a91718cbe9192d86e88c7788698d3ce17db260d - IP: ::1
+2026-03-06 08:54:38 [error]: ReferenceError: next is not defined
+    at model.<anonymous> (C:\Users\User\OneDrive\Desktop\imthon.5\src\models\User.js:55:37)
+    at Kareem.execPre (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\kareem\index.js:68:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:642:5)
+    at async verifyEmail (C:\Users\User\OneDrive\Desktop\imthon.5\src\controllers\authController.js:52:5)
+2026-03-06 08:54:38 [info]: GET /favicon.ico - IP: ::1
+2026-03-06 08:54:38 [warn]: 404 - Route topilmadi: /favicon.ico - /favicon.ico - GET - ::1
+2026-03-06 08:55:57 [info]: GET /api/auth/verify/f66dc7fd29323c8d6dd405b96a91718cbe9192d86e88c7788698d3ce17db260d - IP: ::1
+2026-03-06 08:55:58 [error]: ReferenceError: next is not defined
+    at model.<anonymous> (C:\Users\User\OneDrive\Desktop\imthon.5\src\models\User.js:55:37)
+    at Kareem.execPre (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\kareem\index.js:68:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\mongoose\lib\model.js:642:5)
+    at async verifyEmail (C:\Users\User\OneDrive\Desktop\imthon.5\src\controllers\authController.js:52:5)
+2026-03-06 08:56:51 [info]: Server 3000-portda ishga tushdi
+2026-03-06 08:56:54 [info]: MongoDB Atlas connected: ac-1rfmekn-shard-00-02.ahcsh7y.mongodb.net
+2026-03-06 08:56:57 [info]: GET /api/auth/verify/f66dc7fd29323c8d6dd405b96a91718cbe9192d86e88c7788698d3ce17db260d - IP: ::1
+2026-03-06 08:56:58 [info]: Email verified: qodirberganovbotir@gmail.com
+2026-03-06 08:58:47 [info]: POST /api/auth/login - IP: ::1
+2026-03-06 08:58:48 [info]: User logged in: qodirberganovbotir@gmail.com
+2026-03-06 09:05:30 [info]: POST /api/auth/login - IP: ::1
+2026-03-06 09:05:31 [info]: User logged in: qodirberganovbotir@gmail.com
+2026-03-06 09:08:46 [info]: POST /api/categories - IP: ::1
+2026-03-06 09:08:47 [info]: Category created: Chevralet by admin qodirberganovbotir@gmail.com
+2026-03-06 09:10:31 [info]: POST /api/auth/cars - IP: ::1
+2026-03-06 09:10:31 [warn]: 404 - Route topilmadi: /api/auth/cars - /api/auth/cars - POST - ::1
+2026-03-06 09:10:51 [info]: POST /api/cars - IP: ::1
+2026-03-06 09:10:52 [info]: Car created: Chevrolet Malibu by admin qodirberganovbotir@gmail.com
+2026-03-06 09:11:50 [info]: GET /api/categories/69aa534ff2e63720ae0d504d/cars - IP: ::1
+2026-03-06 09:12:59 [info]: GET /api/profil - IP: ::1
+2026-03-06 09:12:59 [warn]: 404 - Route topilmadi: /api/profil - /api/profil - GET - ::1
+2026-03-06 09:13:13 [info]: GET /api/profile - IP: ::1
+2026-03-06 09:16:40 [info]: POST /api/auth/register - IP: ::1
+2026-03-06 09:17:40 [info]: POST /api/auth/register - IP: ::1
+2026-03-06 09:17:44 [info]: Verify email sent to b45785233@gmail.com
+2026-03-06 09:17:44 [info]: New user registered: b45785233@gmail.com
+2026-03-06 09:18:01 [info]: GET /api/auth/verify/399031caf9ace717c84889c69ae6e48e428a064557429fedc3bf17dd31c72187 - IP: ::1
+2026-03-06 09:18:01 [info]: Email verified: b45785233@gmail.com
+2026-03-06 09:18:02 [info]: GET /favicon.ico - IP: ::1
+2026-03-06 09:18:02 [warn]: 404 - Route topilmadi: /favicon.ico - /favicon.ico - GET - ::1
+2026-03-06 09:18:52 [info]: POST /api/auth/login - IP: ::1
+2026-03-06 09:18:53 [info]: User logged in: b45785233@gmail.com
+2026-03-06 09:20:10 [info]: POST /api/profile/save-car/69aa53ccf2e63720ae0d5051 - IP: ::1
+2026-03-06 09:20:46 [info]: GET /api/profile - IP: ::1
+2026-03-06 09:20:46 [warn]: Unauthorized access attempt: jwt expired
+2026-03-06 09:20:55 [info]: GET /api/profile - IP: ::1
+2026-03-06 09:20:55 [warn]: Unauthorized access attempt: jwt malformed
+2026-03-06 09:21:15 [info]: GET /api/profile - IP: ::1
+2026-03-06 09:31:19 [info]: POST /api/auth/refresh-token - IP: ::1
+2026-03-06 09:31:19 [error]: TypeError: Cannot destructure property 'refreshToken' of 'req.body' as it is undefined.
+    at refreshToken (C:\Users\User\OneDrive\Desktop\imthon.5\src\controllers\authController.js:100:27)
+    at Layer.handleRequest (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\index.js:295:15
+    at processParams (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\index.js:582:12)
+    at next (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\User\OneDrive\Desktop\imthon.5\node_modules\router\index.js:186:3)
+2026-03-06 09:33:09 [info]: POST /api/auth/refresh-token - IP: ::1
+2026-03-06 09:35:05 [info]: POST /api/auth/change-password - IP: ::1
+2026-03-06 09:35:05 [warn]: Unauthorized access attempt: jwt expired
+2026-03-06 09:35:12 [info]: POST /api/auth/login - IP: ::1
+2026-03-06 09:35:13 [info]: User logged in: b45785233@gmail.com
+2026-03-06 09:35:30 [info]: POST /api/auth/change-password - IP: ::1
+2026-03-06 09:35:32 [info]: Password changed: b45785233@gmail.com
+2026-03-06 09:36:51 [info]: POST /api/auth/forgot-password - IP: ::1
+2026-03-06 09:36:54 [info]: Forgot password email sent to b45785233@gmail.com
+2026-03-06 09:36:54 [info]: Forgot password request: b45785233@gmail.com
+2026-03-06 09:38:02 [info]: GET /api/auth/reset-password/378a8e253dc7fe29be1acb12f34907823cd8eef3c69ae5dd26c345614df273dd - IP: ::1
+2026-03-06 09:38:02 [warn]: 404 - Route topilmadi: /api/auth/reset-password/378a8e253dc7fe29be1acb12f34907823cd8eef3c69ae5dd26c345614df273dd - /api/auth/reset-password/378a8e253dc7fe29be1acb12f34907823cd8eef3c69ae5dd26c345614df273dd - GET - ::1
+2026-03-06 09:38:02 [info]: GET /favicon.ico - IP: ::1
+2026-03-06 09:38:02 [warn]: 404 - Route topilmadi: /favicon.ico - /favicon.ico - GET - ::1
+2026-03-06 09:45:16 [info]: Server 3000-portda ishga tushdi
+2026-03-06 09:45:19 [info]: MongoDB Atlas connected: ac-1rfmekn-shard-00-00.ahcsh7y.mongodb.net
